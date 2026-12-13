@@ -32,3 +32,28 @@
     padding: 20px;
     border-radius: 10px;
 }
+.my-calculator {
+    background-color: #f5f5f5;
+    width: 90%;
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.my-calculator h3 {
+    margin-bottom: 12px;
+}
+ /* Gemini  used here */
+.my-calculator select,
+.my-calculator input,
+.my-calculator button {
+    padding: 8px 12px;
+    margin: 5px;
+}
+
+#calc-result {
+    margin-top: 12px;
+    font-weight: bold;
+}
