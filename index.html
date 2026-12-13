@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/frappe-charts@1.6.2/dist/frappe-charts.min.iife.js"></script>
+    <title>Money and Crypto Portal</title>
+</head>
+<body>
+    <div class="portal-header">
+        <h1>Welcome to the Money and Crypto Portal</h1>
+        <h2>My Money and Crypto Portal</h2>
+        <p>Here you can Compare historical currency  and cryptocurrency trends</p>
+    </div>
+
+    <div class="portal-controls">
+        <select id="currency-selector">
+            <option value="USD">USD</option>
+            <option value="EUR">EUR</option>
+            <option value="GBP">GBP</option>
+            <option value="BTC">BTC</option>
+            <option value="DOGE">DOGECOIN</option>
+        </select>
+        <select id="period-selector">
+            <option value="180">6 Months</option>
+            <option value="365">1 Year</option>
+            <option value="1825">5 Years</option>
+        </select>
+        <input type="color" id="color-of-chart" value="#0000ff">
+        <button id="reload-button">Reload Data</button>
+    </div>
+    <div id="my-chart"></div>
+    <script src="app.js"></script>
+</body>
+</html>
